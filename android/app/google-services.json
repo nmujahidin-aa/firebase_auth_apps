@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690222930816",
+    "project_id": "auth-dibimbing-01",
+    "storage_bucket": "auth-dibimbing-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690222930816:android:50484ad2d0db0548e0bf65",
+        "android_client_info": {
+          "package_name": "com.example.firebase_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrqo4jgzp8ydywMxmeGieV8uoKLi_YM6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
